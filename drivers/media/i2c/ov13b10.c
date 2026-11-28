@@ -645,6 +645,7 @@ static const struct ov13b10_mode supported_4_lanes_modes[] = {
 		},
 		.link_freq_index = OV13B10_LINK_FREQ_INDEX_0,
 	},
+#if 0
 	{
 		.width = 2104,
 		.height = 1560,
@@ -669,6 +670,7 @@ static const struct ov13b10_mode supported_4_lanes_modes[] = {
 		},
 		.link_freq_index = OV13B10_LINK_FREQ_INDEX_0,
 	},
+#endif
 	{
 		.width = 1364,
 		.height = 768,
